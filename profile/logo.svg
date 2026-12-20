@@ -3,11 +3,11 @@
 <circle cx="256" cy="256" r="214" fill="none" stroke="#111" stroke-width="40"/>
 <circle cx="256" cy="256" r="170" fill="none" stroke="#111" stroke-width="6"/>
 <rect x="152.29" y="152.29" width="61.14" height="61.14" fill="#111"/>
-<text x="182.86" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">a</text>
+<text x="182.86" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">A</text>
 <rect x="225.43" y="152.29" width="61.14" height="61.14" fill="#111"/>
-<text x="256.00" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">s</text>
+<text x="256.00" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">S</text>
 <rect x="298.57" y="152.29" width="61.14" height="61.14" fill="#111"/>
-<text x="329.14" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">d</text>
+<text x="329.14" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">D</text>
 <rect x="152.29" y="298.57" width="61.14" height="61.14" fill="#111"/>
 <text x="182.86" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">3</text>
 <rect x="225.43" y="298.57" width="61.14" height="61.14" fill="#111"/>
