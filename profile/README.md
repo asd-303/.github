@@ -1,7 +1,5 @@
 <p align="center"><img src="logo.svg" alt="asd 303" width="160"></p>
 
-<p align="center">Open-source audio software.</p>
-
 ## Projects
 
 | Project | What it is |
