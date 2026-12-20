@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#E8FF3A"/>
+<circle cx="256" cy="256" r="214" fill="none" stroke="#111" stroke-width="40"/>
+<circle cx="256" cy="256" r="170" fill="none" stroke="#111" stroke-width="6"/>
+<rect x="152.29" y="152.29" width="61.14" height="61.14" fill="#111"/>
+<text x="182.86" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">a</text>
+<rect x="225.43" y="152.29" width="61.14" height="61.14" fill="#111"/>
+<text x="256.00" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">s</text>
+<rect x="298.57" y="152.29" width="61.14" height="61.14" fill="#111"/>
+<text x="329.14" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">d</text>
+<rect x="152.29" y="298.57" width="61.14" height="61.14" fill="#111"/>
+<text x="182.86" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">3</text>
+<rect x="225.43" y="298.57" width="61.14" height="61.14" fill="#111"/>
+<text x="256.00" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">0</text>
+<rect x="298.57" y="298.57" width="61.14" height="61.14" fill="#111"/>
+<text x="329.14" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">3</text>
+<rect x="152.29" y="250.00" width="207.43" height="12" fill="#111"/>
+<g stroke="#111" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="0.1 7" stroke-linecap="round">
+<line x1="73.14" y1="0" x2="73.14" y2="512"/>
+<line x1="0" y1="73.14" x2="512" y2="73.14"/>
+<line x1="146.29" y1="0" x2="146.29" y2="512"/>
+<line x1="0" y1="146.29" x2="512" y2="146.29"/>
+<line x1="219.43" y1="0" x2="219.43" y2="512"/>
+<line x1="0" y1="219.43" x2="512" y2="219.43"/>
+<line x1="292.57" y1="0" x2="292.57" y2="512"/>
+<line x1="0" y1="292.57" x2="512" y2="292.57"/>
+<line x1="365.71" y1="0" x2="365.71" y2="512"/>
+<line x1="0" y1="365.71" x2="512" y2="365.71"/>
+<line x1="438.86" y1="0" x2="438.86" y2="512"/>
+<line x1="0" y1="438.86" x2="512" y2="438.86"/>
+</g>
+<rect x="438.86" y="438.86" width="73.14" height="73.14" fill="#111"/>
+</svg>
