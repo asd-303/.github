@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" fill="#E8FF3A"/>
+<rect width="512" height="512" fill="#BFFF00"/>
 <circle cx="256" cy="256" r="214" fill="none" stroke="#111" stroke-width="40"/>
 <circle cx="256" cy="256" r="170" fill="none" stroke="#111" stroke-width="6"/>
 <rect x="152.29" y="152.29" width="61.14" height="61.14" fill="#111"/>
-<text x="182.86" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">A</text>
+<text x="182.86" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#BFFF00">A</text>
 <rect x="225.43" y="152.29" width="61.14" height="61.14" fill="#111"/>
-<text x="256.00" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">S</text>
+<text x="256.00" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#BFFF00">S</text>
 <rect x="298.57" y="152.29" width="61.14" height="61.14" fill="#111"/>
-<text x="329.14" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">D</text>
+<text x="329.14" y="198.86" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#BFFF00">D</text>
 <rect x="152.29" y="298.57" width="61.14" height="61.14" fill="#111"/>
-<text x="182.86" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">3</text>
+<text x="182.86" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#BFFF00">3</text>
 <rect x="225.43" y="298.57" width="61.14" height="61.14" fill="#111"/>
-<text x="256.00" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">0</text>
+<text x="256.00" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#BFFF00">0</text>
 <rect x="298.57" y="298.57" width="61.14" height="61.14" fill="#111"/>
-<text x="329.14" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#E8FF3A">3</text>
+<text x="329.14" y="345.14" font-family="Fira Sans" font-weight="700" font-size="46" text-anchor="middle" fill="#BFFF00">3</text>
 <rect x="152.29" y="250.00" width="207.43" height="12" fill="#111"/>
 <g stroke="#111" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="0.1 7" stroke-linecap="round">
 <line x1="73.14" y1="0" x2="73.14" y2="512"/>
